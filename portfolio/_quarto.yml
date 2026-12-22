@@ -35,6 +35,9 @@ website:
       - icon: linkedin
         href: https://www.linkedin.com/in/martin-ndemo/
         aria-label: LinkedIn
+      - text: X
+        href: https://x.com/SatoMartin
+        aria-label: X (formerly Twitter)
   page-footer:
     left: "Martin Sato · Ghent, Belgium"
     right:
@@ -42,6 +45,8 @@ website:
         href: https://github.com/martinsato
       - text: LinkedIn
         href: https://www.linkedin.com/in/martin-ndemo/
+      - text: X
+        href: https://x.com/SatoMartin
   search: true
 
 format:

@@ -45,11 +45,6 @@ My work spans agricultural markets, forecasting, food security and applied resea
 Experience in agricultural economics and applied data analysis
 :::
 ::: {.proof-card}
-**500+ farmers**
-
-Survey data analysed to support agricultural planning
-:::
-::: {.proof-card}
 **12,000+ households**
 
 Food-stress early warnings helped inform relief efforts

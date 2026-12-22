@@ -8,7 +8,7 @@ description: "Professional experience, academic training and technical strengths
 *2021–2024 · Kenya*
 
 - Developed and maintained a food-stress forecasting model using R and SQL. Its early warnings helped inform relief for more than 12,000 households.
-- Analysed survey data from more than 500 smallholder farmers to identify productivity gaps and support county-level agricultural planning.
+- Analysed smallholder-farmer survey data to identify productivity gaps and support county-level agricultural planning.
 - Evaluated food-security interventions using regression methods and contributed to targeting decisions.
 - Developed dashboards, reports and data quality checks for agricultural and food-security monitoring.
 - Supported survey design, collection and validation to strengthen policy-relevant evidence.
