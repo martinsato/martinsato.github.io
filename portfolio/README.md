@@ -1,6 +1,6 @@
 # Martin Sato — personal portfolio (Quarto)
 
-The public portfolio sources live here, independent of the legacy HTML website at the repository root. Quarto generates the browsing interface from Markdown, YAML, R and Python; you do not have to hand-write HTML or JavaScript.
+The public portfolio sources live here. The original HTML website is preserved on the `archive/legacy-website` branch, separate from the active site. Quarto generates the browsing interface from Markdown, YAML, R and Python; you do not have to hand-write HTML or JavaScript.
 
 ## 1. Preview on your computer
 
@@ -50,16 +50,13 @@ The example date is illustrative; publications must use their real publication d
 
 ## 3. Publish through GitHub Pages
 
-This migration keeps the current root HTML files untouched. When you have reviewed the PR and its build:
+GitHub Pages is configured to publish through **GitHub Actions**. The Quarto portfolio workflow renders this directory and deploys the generated site to [martinsato.github.io](https://martinsato.github.io/).
 
-1. Merge the reviewed pull request into main.
-2. Open the repository **Settings → Pages** and select **GitHub Actions** as the Source (instead of the existing branch source).
-3. From **Actions → Quarto portfolio → Run workflow**, select main. The workflow renders this folder and deploys the static site to your existing website address.
-4. Future changes to portfolio/ on main automatically rebuild and deploy.
+1. Edit or add the appropriate Markdown/Quarto file in this directory.
+2. Commit changes to main, or open a pull request and merge it after reviewing the build.
+3. Changes under portfolio/ on main automatically trigger the build and deployment. For a manual rebuild, use **Actions → Quarto portfolio → Run workflow** and select main.
 
-The action runs build and validation for pull requests but only deploys from main. The old website files remain recoverable in the root. To roll back, change the Pages source to the previous branch/folder after reviewing its configuration, or revert to a prior approved workflow commit.
-
-Publishing a new version is a separate step from creating the source; do not switch Pages until you have reviewed the new portfolio.
+Pull requests are built and validated without deployment. Only main deploys. The old HTML website is preserved in the [archive/legacy-website branch](https://github.com/martinsato/martinsato.github.io/tree/archive/legacy-website); its assets and code are no longer in the active branch. To roll back the Quarto site, revert a reviewed commit and let the workflow redeploy it.
 
 ## 4. How it works
 
