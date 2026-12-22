@@ -1,0 +1,27 @@
+---
+title: "Flemish Pig Price Brief"
+description: "An agricultural market intelligence pipeline combining Belgian pig and feed-grain prices, forecasting, backtesting and R validation."
+categories: [Agricultural economics, Python, R, Forecasting]
+image: ../assets/pig-price.png
+priority: 1
+toc: true
+---
+**Status:** Ongoing (December 2026–January 2027)
+
+[Source code and documentation](https://github.com/martinsato/flemish-pig-brief){.btn .btn-primary}
+
+## The problem
+Pig prices alone do not fully capture the cost pressure on farms. This project combines pig and feed-grain prices to produce a price-cost signal and assess the uncertainty in market forecasts.
+
+## Data and methods
+- Public weekly Belgian pig, feed wheat and feed barley prices from the European Commission Agri-food Data Portal.
+- Python pipeline for data download, cleaning and price-cost indicators.
+- Regression forecasts benchmarked with walk-forward validation and historical error ranges.
+- Independent R validation, an R Shiny dashboard, automated tests and a weekly refresh workflow.
+
+![Price relative to feed-grain cost; chart from the project repository.](../assets/pig-price.png){fig-alt="Chart showing the historical pig to grain price-cost indicator"}
+
+## Evaluation
+The repository reports a 22.7% reduction in 12-week forecast MAE over the three-year backtest relative to the last-value baseline. The improvement was smaller (5.2%) over the latest year, and the one-week regression forecast did not outperform the baseline.
+
+These are historical backtest results, not guaranteed future forecast accuracy. See the [complete methodology and limitations](https://github.com/martinsato/flemish-pig-brief).

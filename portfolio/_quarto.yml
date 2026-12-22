@@ -1,0 +1,60 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "projects/*.qmd"
+    - "publications/*.qmd"
+    - "notes/*.qmd"
+
+website:
+  title: "Martin Sato"
+  description: "Data Analyst, Statistician and Agricultural Economist · Research and reproducible analysis"
+  site-url: https://martinsato.github.io
+  navbar:
+    logo-alt: "Martin Sato"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - href: experience.qmd
+        text: Experience
+      - href: projects.qmd
+        text: Projects
+      - href: publications.qmd
+        text: Publications
+      - href: notes.qmd
+        text: Analysis notes
+      - href: contact.qmd
+        text: Contact
+    right:
+      - icon: github
+        href: https://github.com/martinsato
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/martin-ndemo/
+        aria-label: LinkedIn
+  page-footer:
+    left: "Martin Sato · Ghent, Belgium"
+    right:
+      - text: GitHub
+        href: https://github.com/martinsato
+      - text: LinkedIn
+        href: https://www.linkedin.com/in/martin-ndemo/
+  search: true
+
+format:
+  html:
+    theme: [cosmo, theme.scss]
+    css: styles.css
+    toc: true
+    code-copy: true
+    code-fold: true
+    code-summary: "Show reproducible code"
+    smooth-scroll: true
+    respect-user-color-scheme: false
+
+execute:
+  echo: true
+  warning: false

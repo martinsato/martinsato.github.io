@@ -1,0 +1,14 @@
+---
+title: "Contact"
+description: "Professional networking and opportunities"
+toc: false
+---
+I welcome conversations about data analytics, statistics, agricultural economics, research and collaborations. I am interested in internships in Belgium from March 2027, as well as suitable international opportunities.
+
+**Location:** Ghent, Belgium
+
+- [Connect with me on LinkedIn](https://www.linkedin.com/in/martin-ndemo/)
+- [Explore my work on GitHub](https://github.com/martinsato)
+- [View research publications](publications.qmd)
+
+Please reach out through LinkedIn for professional enquiries.

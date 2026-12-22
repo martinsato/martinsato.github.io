@@ -1,0 +1,14 @@
+---
+title: "Certified Organic Livestock: Probability & Sampling"
+description: "Empirical probabilities, distribution shape, sampling variability and confidence intervals using state-level livestock records."
+categories: [Statistics, Agriculture, Google Sheets]
+image: ../assets/organic-livestock.png
+priority: 5
+---
+[Source data documentation and analysis](https://github.com/martinsato/Organic-livestock-probability-analysiss){.btn .btn-primary}
+
+This ALX Data Analytics project examines USDA-reported certified organic livestock records across US states. It explores empirical probabilities, skewness, variation across samples and 95% confidence intervals.
+
+![State-level livestock distribution from the original project.](../assets/organic-livestock.png){fig-alt="Histogram of certified organic livestock by state"}
+
+The original analysis used Google Sheets. The repository documents calculations and treats missing observations as missing rather than zero.

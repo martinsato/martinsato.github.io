@@ -1,0 +1,19 @@
+---
+title: "Determinants of Kenyan Tea Exports: The Gravity Model Approach"
+description: "Single-author research applying a gravity model and panel-data methods to Kenyan tea exports and 15 trading partners from 1990 to 2017."
+date: 2020-07-31
+author: "Martin Ndemo Sato"
+categories: [Agricultural economics, Trade, Panel data, Econometrics]
+toc: false
+---
+**Journal:** Journal of Economics and Sustainable Development
+
+**Published:** 31 July 2020
+
+**DOI:** [10.7176/JESD/10-14-15](https://doi.org/10.7176/JESD/10-14-15)
+
+The study investigates factors associated with Kenya's tea export flows to 15 major trading partners over the 1990–2017 period, applying a gravity model and panel-data methods.
+
+**Methods:** Gravity modelling, fixed effects, random effects and pooled effects.
+
+[Read the original journal article](https://www.iiste.org/Journals/index.php/JEDS/article/view/53410/0){.btn .btn-primary}

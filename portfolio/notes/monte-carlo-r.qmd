@@ -1,0 +1,22 @@
+---
+title: "Checking a simulated probability in R"
+description: "Using fixed-seed Monte Carlo simulation and comparing an estimate with an exact Normal probability."
+date: 2026-12-22
+categories: [R, Statistics, Simulation]
+engine: knitr
+---
+Suppose a random variable follows a Normal distribution with mean 1 and standard deviation 10. What is the probability that it is between 3 and 6?
+
+```{r}
+set.seed(42)
+draws <- rnorm(100000, mean = 1, sd = 10)
+p_sim <- mean(draws >= 3 & draws <= 6)
+p_exact <- pnorm(6, mean = 1, sd = 10) -
+  pnorm(3, mean = 1, sd = 10)
+data.frame(simulated = p_sim, exact = p_exact,
+           absolute_error = abs(p_sim - p_exact))
+```
+
+The simulated proportion approximates the analytic probability. Because the simulation is finite, some sampling error is expected. A fixed seed makes it reproducible.
+
+This example is adapted from my [Monte Carlo Simulation in R project](https://github.com/martinsato/monte-carlo-simulation-r).

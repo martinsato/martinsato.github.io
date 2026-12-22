@@ -1,0 +1,20 @@
+---
+title: "Projects"
+description: "Data analytics, statistics and agricultural economics portfolio"
+page-layout: full
+toc: false
+listing:
+  contents: projects/*.qmd
+  type: grid
+  sort: "priority asc"
+  field-types:
+    priority: number
+  fields: [image, title, description, categories]
+  categories: true
+  filter-ui: true
+  sort-ui: false
+  grid-columns: 3
+  image-height: 180px
+  page-size: 12
+---
+Explore my applied work in agricultural market analysis, statistics, data storytelling and model evaluation. Each project explains its data, methods, limitations and reproducible source.

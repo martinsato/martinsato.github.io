@@ -1,0 +1,21 @@
+---
+title: "Belgium's Births, 1840–2024"
+description: "An R Markdown data story on 185 years of Belgian birth records, combining reproducible statistics with historical context."
+categories: [R, Data storytelling, Demography]
+image: ../assets/belgium-births.png
+priority: 2
+---
+[Source code and data documentation](https://github.com/martinsato/belgium-births-story){.btn .btn-primary}
+
+## The question
+How have annual live births in Belgium changed through growth, war, demographic shifts and more recent declines?
+
+## Method
+The project uses the Human Mortality Database birth series, with separate loading, cleaning and summary functions in R and a reproducible R Markdown report. Visual storytelling explores five periods and sex-ratio patterns.
+
+![Reported live births in two selected years (not a continuous time series).](../assets/belgium-births.png){fig-alt="Comparison of live births in Belgium in 1901 and 2024"}
+
+The report records 109,154 live births in 2024 compared with the historical peak of 201,608 in 1901. The underlying data and licensing information are documented in the repository.
+
+## Skills demonstrated
+R Markdown, data cleaning, exploratory data analysis, time-series visualization and communicating demographic trends.

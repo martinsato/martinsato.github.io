@@ -1,0 +1,35 @@
+---
+title: "Comparing forecasts with MAE in Python"
+description: "A small reproducible check of the relative forecast error improvements reported by my Flemish Pig Price Brief project."
+date: 2026-12-22
+categories: [Python, Forecasting, Model evaluation]
+jupyter: python3
+---
+Mean absolute error (MAE) is the mean absolute difference between forecasts and observations. Lower MAE is preferable when forecasts are evaluated on the same observations and horizons.
+
+The example below recomputes relative error reductions from the rounded three-year MAE values documented in the [project README](https://github.com/martinsato/flemish-pig-brief). This is a calculation check, not an independent forecast validation.
+
+```{python}
+from matplotlib import pyplot as plt
+
+horizons = [1, 4, 8, 12]
+baseline = [2.15, 7.49, 12.72, 15.56]
+regression = [2.22, 6.84, 10.46, 12.03]
+gain = [100 * (b-r) / b for b, r in zip(baseline, regression)]
+
+fig, ax = plt.subplots(figsize=(7, 3.8))
+ax.bar([str(h) for h in horizons], gain,
+       color=["#b9684d" if x < 0 else "#368365" for x in gain])
+ax.axhline(0, color="#263b32", linewidth=1)
+ax.set(ylabel="MAE reduction (%)", xlabel="Forecast horizon (weeks)",
+       title="Regression vs last-value baseline")
+for i, value in enumerate(gain):
+    ax.text(i, value, f"{value:.1f}%", ha="center",
+            va="bottom" if value >= 0 else "top")
+ax.spines[["top", "right"]].set_visible(False)
+ax.margins(y=0.18)
+plt.tight_layout()
+plt.show()
+```
+
+The one-week result is negative: regression was less accurate than the baseline in that backtest. The other horizons improved, with the largest reduction at 12 weeks. Rounded input values can yield slightly different percentages than calculations using unrounded errors.

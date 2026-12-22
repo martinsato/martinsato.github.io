@@ -1,0 +1,80 @@
+---
+pagetitle: "Martin Sato | Data Analyst, Statistician & Agricultural Economist"
+page-layout: full
+toc: false
+listing:
+  - id: selected-projects
+    contents: projects/*.qmd
+    type: grid
+    sort: "priority asc"
+    field-types:
+      priority: number
+    max-items: 3
+    grid-columns: 3
+    image-height: 170px
+    fields: [image, title, description, categories]
+---
+::::: {.hero}
+:::: {.hero-copy}
+::: {.eyebrow}
+Ghent, Belgium · Statistical Data Analysis, Ghent University
+:::
+
+# Martin Sato {.hero-name}
+
+::: {.role-line}
+Data Analyst | Statistician | Agricultural Economist
+:::
+
+I use statistical modelling, reproducible code and economic reasoning to turn complex data into evidence for better decisions.
+
+My work spans agricultural markets, forecasting, food security and applied research, using R, Python, SQL and Power BI.
+
+[Explore my projects](projects.qmd){.btn .btn-primary} [View publications](publications.qmd){.btn .btn-outline-primary}
+::::
+
+::: {.hero-portrait}
+![Martin Sato](assets/photo.jpg){fig-alt="Portrait of Martin Sato" fig-cap=""}
+:::
+:::::
+
+:::: {.proof-grid}
+::: {.proof-card}
+**3+ years**
+
+Experience in agricultural economics and applied data analysis
+:::
+::: {.proof-card}
+**500+ farmers**
+
+Survey data analysed to support agricultural planning
+:::
+::: {.proof-card}
+**12,000+ households**
+
+Food-stress early warnings helped inform relief efforts
+:::
+::::
+
+## Selected projects
+
+::: {.section-lead}
+A selection of reproducible analyses, statistical experiments and research-oriented data products.
+:::
+
+::: {#selected-projects}
+:::
+
+[Browse the complete portfolio](projects.qmd){.btn .btn-outline-primary}
+
+## Research publication
+
+[**Determinants of Kenyan Tea Exports: The Gravity Model Approach**](publications/kenyan-tea-exports.qmd)
+
+Journal of Economics and Sustainable Development · 2020 · Panel data and gravity modelling
+
+## Let's connect
+
+I am currently studying Statistical Data Analysis at Ghent University and interested in opportunities in data analytics, statistics, economic research and agricultural market intelligence.
+
+[Contact me](contact.qmd){.btn .btn-primary} [LinkedIn](https://www.linkedin.com/in/martin-ndemo/){.btn .btn-outline-primary}
