@@ -1,0 +1,19 @@
+---
+title: "Climate Indicators: Regression Modelling"
+description: "Linear and polynomial regression, residual diagnostics and error measures reproduced in Python using synthetic coursework data."
+categories: [Python, Regression, Statistics]
+image: ../assets/climate.png
+priority: 4
+---
+[Source code and full analysis](https://github.com/martinsato/climate-indicators-regression-analysis){.btn .btn-primary}
+
+::: {.callout-important}
+## Data disclosure
+This project uses a synthetic teaching dataset from ALX coursework, not measurements from an official climate agency. Findings are not evidence about real climate trends.
+:::
+
+The project compares linear and polynomial trend models, evaluates residual patterns and calculates MAE, MSE and RMSE. The original Google Sheets workflow was reproduced and extended in Python.
+
+![Example regression chart using the synthetic coursework dataset.](../assets/climate.png){fig-alt="Linear trend fitted to synthetic climate indicator data"}
+
+The analysis demonstrates model diagnostics, reproducibility and the bias–variance tradeoff.

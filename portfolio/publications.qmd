@@ -1,0 +1,13 @@
+---
+title: "Publications"
+description: "Published research and academic work"
+toc: false
+listing:
+  contents: publications/*.qmd
+  type: default
+  sort: "date desc"
+  fields: [date, title, description]
+  sort-ui: false
+  filter-ui: true
+---
+Published academic research using quantitative methods in agricultural economics and trade.

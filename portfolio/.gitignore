@@ -1,0 +1,7 @@
+/_site/
+/.quarto/
+/_freeze/
+/.venv/
+/.Rproj.user/
+*.quarto_ipynb
+__pycache__/

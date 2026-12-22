@@ -1,0 +1,28 @@
+/*-- scss:defaults --*/
+$body-bg: #f9f8f3;
+$body-color: #20342e;
+$primary: #205a47;
+$link-color: #205a47;
+$navbar-bg: #102f26;
+$navbar-fg: #f9f8f3;
+$font-family-sans-serif: system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-family: Georgia, "Times New Roman", serif;
+$headings-color: #163d30;
+$headings-font-weight: 500;
+$font-size-base: 1.02rem;
+$border-radius: .65rem;
+$card-border-color: #dce5dd;
+
+/*-- scss:rules --*/
+.navbar {
+  box-shadow: 0 1px 5px rgba(16, 47, 38, .12);
+}
+.navbar-brand {
+  font-family: Georgia, serif;
+  font-weight: 600;
+  letter-spacing: -.025em;
+}
+.navbar .nav-link {
+  font-size: .88rem;
+  font-weight: 500;
+}

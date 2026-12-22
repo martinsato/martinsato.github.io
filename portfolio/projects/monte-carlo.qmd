@@ -1,0 +1,18 @@
+---
+title: "Monte Carlo Simulation in R"
+description: "Reproducible simulations illustrating uncertainty, probability distributions, sampling and theoretical checks."
+categories: [R, Statistics, Simulation]
+image: ../assets/monte-carlo.png
+priority: 3
+---
+[Source code and full tutorial](https://github.com/martinsato/monte-carlo-simulation-r){.btn .btn-primary}
+
+## What this project does
+Explains Monte Carlo simulation using Normal distributions, coin flips, Poisson food-safety non-compliance counts and sampling distributions of a mean.
+
+## Method
+The examples use base R, fixed random seeds, vectorized calculations and comparisons with theoretical values where available.
+
+![Sampling distribution from the original R tutorial.](../assets/monte-carlo.png){fig-alt="Histogram of simulated sample means"}
+
+This is an educational statistical project rather than a real-world risk assessment. See a short executable example in my [R analysis note](../notes/monte-carlo-r.qmd).

@@ -1,0 +1,33 @@
+---
+title: "About me"
+description: "My background and analytical focus"
+toc: false
+---
+I am a data analyst, statistician and agricultural economist with more than three years of experience using survey and administrative data to inform policy, business decisions and sustainable development.
+
+I am pursuing an MSc in Statistical Data Analysis at Ghent University. My earlier graduate training in Rural Development and Agricultural Economics and Management gives me a strong foundation in both quantitative methods and the economic questions behind them.
+
+## My approach
+
+I aim to produce analyses that are reproducible, transparent about uncertainty, and useful to the people making decisions. I care about how data are collected, what a model assumes, how predictions perform out of sample and how findings are communicated.
+
+:::: {.skill-grid}
+::: {.skill-card}
+### Statistics
+Statistical inference, regression, econometrics, survey methods, simulation, model validation and forecasting.
+:::
+::: {.skill-card}
+### Data analysis
+R, Python, SQL, Power BI, Excel and Stata; cleaning, visualization, reporting and reproducible workflows.
+:::
+::: {.skill-card}
+### Agricultural economics
+Agricultural market intelligence, food systems, trade, rural development and policy analysis.
+:::
+::: {.skill-card}
+### Applied research
+Impact evaluation, monitoring and evaluation, survey design, data quality and decision support.
+:::
+::::
+
+[Explore experience and education](experience.qmd){.btn .btn-outline-primary}

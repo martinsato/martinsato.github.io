@@ -1,0 +1,13 @@
+---
+title: "Analysis notes"
+description: "Reproducible Python and R examples"
+toc: false
+listing:
+  contents: notes/*.qmd
+  type: default
+  sort: "date desc"
+  fields: [title, description, categories]
+  categories: true
+  filter-ui: true
+---
+Reproducible examples and learning notes in Python and R. Each note includes the relevant source code and assumptions.

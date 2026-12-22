@@ -1,0 +1,19 @@
+---
+title: "US Renewable Energy: Visualisation"
+description: "Four chart families for exploring capacity, generation, investment and composition in a synthetic dataset."
+categories: [Data visualization, Google Sheets]
+image: ../assets/renewable-energy.png
+priority: 6
+---
+[Source code and full analysis](https://github.com/martinsato/us-renewable-energy-visualisation){.btn .btn-primary}
+
+::: {.callout-important}
+## Data disclosure
+The 2,500-row dataset is synthetic teaching data, not official US renewable-energy measurements. Results should not be used for policy or investment decisions.
+:::
+
+This project demonstrates comparison, composition, relationship and distribution charts, as well as choosing an appropriate visual for the analytical question.
+
+![Illustrative relationship chart using the synthetic dataset.](../assets/renewable-energy.png){fig-alt="Scatter plot of installed capacity and generation in synthetic data"}
+
+The original analysis was completed in Google Sheets with filtering, pivot tables and charts.
