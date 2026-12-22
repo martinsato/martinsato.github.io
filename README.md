@@ -16,8 +16,8 @@ This website is built with Quarto, Markdown, Python and R, and automatically pub
 | Publications | `portfolio/publications/` |
 | Analysis notes | `portfolio/notes/` |
 | Contact links | `portfolio/contact.qmd` |
-| Navigation and shared styling | `portfolio/_quarto.yml`, `portfolio/styles.css`, `portfolio/branding.css`, `portfolio/banner.css`, `portfolio/theme.scss` |
-| Homepage banner | `portfolio/assets/farm-data-banner.jpg`, `portfolio/banner.css` |
+| Navigation and shared styling | `portfolio/_quarto.yml`, `portfolio/styles.css`, `portfolio/branding.css`, `portfolio/banner-compact.css`, `portfolio/theme.scss` |
+| Homepage banner | `portfolio/assets/farm-data-banner.jpg`, `portfolio/banner-compact.css` |
 | Charts and photos | `portfolio/assets/` |
 
 See the [portfolio maintenance guide](portfolio/README.md) for previewing and publishing, or adding new entries. No manual HTML editing is required.
