@@ -1,0 +1,73 @@
+/* Homepage banner and professional contact links. */
+.homepage-banner {
+  display: flex;
+  align-items: center;
+  min-height: clamp(190px, 22vw, 270px);
+  margin: 1.3rem 0 1.45rem;
+  padding: clamp(1.35rem, 3.8vw, 3rem);
+  border-radius: 1.1rem;
+  overflow: hidden;
+  color: #fff;
+  background-color: #143b30;
+  background-image: linear-gradient(90deg, rgba(10, 31, 24, .45) 0%, rgba(10, 31, 24, .14) 53%, transparent 100%), url("assets/agriculture-data-banner.jpg");
+  background-position: center;
+  background-size: cover;
+  box-shadow: 0 5px 16px #173a2b14;
+}
+.homepage-banner p {
+  margin: 0;
+  max-width: 17ch;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.85rem, 3.9vw, 3.3rem);
+  font-weight: 600;
+  letter-spacing: -.025em;
+  line-height: 1.12;
+  text-shadow: 0 2px 9px #102f26aa;
+}
+.homepage-banner + .hero { margin-top: 0; }
+.contact-location { font-weight: 600; color: var(--muted, #52635b); }
+.contact-location::before, .publication-link::before { margin-right: .55rem; }
+.contact-links ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 1.55rem 0 1.35rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 295px), 1fr));
+  gap: .85rem;
+}
+.contact-links li { min-width: 0; margin: 0; }
+.contact-links a.contact-link {
+  display: flex;
+  width: 100%;
+  min-height: 68px;
+  height: 100%;
+  align-items: center;
+  gap: .85rem;
+  padding: .9rem 1rem;
+  background: #fff;
+  border: 1px solid #dce5dd;
+  border-radius: .65rem;
+  color: #163d30;
+  font-size: .99rem;
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  box-shadow: 0 2px 8px #183a2110;
+}
+.contact-links a.contact-link::before {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  font-size: 1.23rem;
+  color: #205a47;
+}
+.contact-links a.contact-link:hover { border-color: #91b9a2; background: #eef4ed; }
+.publication-link { color: #205a47; font-weight: 600; }
+@media (max-width: 760px) {
+  .homepage-banner { min-height: 175px; padding: 1.25rem; background-position: 54% center; }
+  .homepage-banner p { max-width: 12ch; }
+  .contact-links ul { grid-template-columns: 1fr; }
+}

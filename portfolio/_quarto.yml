@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - assets/agriculture-data-banner.jpg
   render:
     - "*.qmd"
     - "projects/*.qmd"
@@ -29,13 +31,16 @@ website:
       - href: contact.qmd
         text: Contact
     right:
+      - icon: envelope-fill
+        href: mailto:martinsato.sato38@gmail.com
+        aria-label: Email
       - icon: github
         href: https://github.com/martinsato
         aria-label: GitHub
       - icon: linkedin
         href: https://www.linkedin.com/in/martin-ndemo/
         aria-label: LinkedIn
-      - text: X
+      - icon: twitter-x
         href: https://x.com/SatoMartin
         aria-label: X (formerly Twitter)
   page-footer:
@@ -52,7 +57,7 @@ website:
 format:
   html:
     theme: [cosmo, theme.scss]
-    css: styles.css
+    css: [styles.css, branding.css]
     toc: true
     code-copy: true
     code-fold: true

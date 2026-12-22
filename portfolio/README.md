@@ -33,10 +33,11 @@ You can use the RStudio Terminal for these commands. On Windows, ensure the R in
 | New publication | publications/my-new-paper.qmd |
 | New Python/R note | notes/my-note.qmd |
 | New chart or photo | assets/ |
+| Homepage banner | assets/agriculture-data-banner.jpg, branding.css |
 | Professional experience / education | experience.qmd |
 | Personal biography | about.qmd |
 | Contact and links | contact.qmd |
-| Navigation or global style (rarely) | _quarto.yml, theme.scss, styles.css |
+| Navigation or global style (rarely) | _quarto.yml, theme.scss, styles.css, branding.css |
 
 The project, publication and notes listings read their folders automatically. The three highest-priority projects appear on the home page (lower numeric priority appears earlier). For a new item, copy an existing .qmd file or use the helper:
 

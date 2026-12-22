@@ -1,16 +1,19 @@
 ---
 title: "Contact"
-description: "Professional networking and opportunities"
+description: "Professional opportunities, consultancy and collaboration"
 toc: false
 ---
-I welcome conversations about data analytics, statistics, agricultural economics, research and collaborations. I am interested in internships in Belgium from March 2027, as well as suitable international opportunities.
+I am open to professional opportunities, consultancies, research collaborations and project-based assignments in data analysis, statistics, agricultural economics and related fields. I welcome international collaborations and would be happy to discuss how I can contribute to your project or organisation.
 
-**Location:** Ghent, Belgium
+[Ghent, Belgium]{.bi .bi-geo-alt-fill .contact-location}
 
-- **Email:** [martinsato.sato38@gmail.com](mailto:martinsato.sato38@gmail.com)
-- [Connect with me on LinkedIn](https://www.linkedin.com/in/martin-ndemo/)
-- [Connect with me on X (@SatoMartin)](https://x.com/SatoMartin)
-- [Explore my work on GitHub](https://github.com/martinsato)
-- [View research publications](publications.qmd)
+::: {.contact-links}
 
-Please reach out by email or LinkedIn for professional enquiries.
+- [martinsato.sato38@gmail.com](mailto:martinsato.sato38@gmail.com){.contact-link .bi .bi-envelope-fill}
+- [LinkedIn · Martin Ndemo](https://www.linkedin.com/in/martin-ndemo/){.contact-link .bi .bi-linkedin}
+- [X · @SatoMartin](https://x.com/SatoMartin){.contact-link .bi .bi-twitter-x}
+- [GitHub · martinsato](https://github.com/martinsato){.contact-link .bi .bi-github}
+
+:::
+
+[View research publications](publications.qmd){.publication-link .bi .bi-journal-text}

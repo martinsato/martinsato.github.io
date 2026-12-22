@@ -14,6 +14,10 @@ listing:
     image-height: 170px
     fields: [image, title, description, categories]
 ---
+::: {.homepage-banner}
+**Agriculture & Data Analysis**
+:::
+
 ::::: {.hero}
 :::: {.hero-copy}
 ::: {.eyebrow}
@@ -70,6 +74,6 @@ Journal of Economics and Sustainable Development · 2020 · Panel data and gravi
 
 ## Let's connect
 
-I am currently studying Statistical Data Analysis at Ghent University and interested in opportunities in data analytics, statistics, economic research and agricultural market intelligence.
+I am open to professional opportunities, consultancies, research collaborations and project-based assignments in data analytics, statistics, economic research and agricultural market intelligence.
 
 [Contact me](contact.qmd){.btn .btn-primary} [LinkedIn](https://www.linkedin.com/in/martin-ndemo/){.btn .btn-outline-primary}
