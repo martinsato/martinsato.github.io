@@ -1,8 +1,12 @@
-/* Text-free homepage masthead. The wide image retains its full composition. */
+/* Compact, text-free homepage masthead. The original photograph is unchanged. */
+#quarto-document-content:has(.farm-banner) {
+  margin-top: 0;
+  padding-top: 0;
+}
 .farm-banner {
-  margin: 1.3rem 0 1.45rem;
+  margin: .35rem 0 1rem;
   overflow: hidden;
-  border-radius: 1.1rem;
+  border-radius: .8rem;
   background-color: #143b30;
   box-shadow: 0 5px 16px #173a2b14;
 }
@@ -14,7 +18,9 @@
   display: block;
   width: 100%;
   max-width: 100%;
-  height: auto;
+  height: clamp(94px, 16.7vw, 225px);
+  object-fit: cover;
+  object-position: center 76%;
   border: 0;
 }
 .farm-banner figcaption { display: none; }
