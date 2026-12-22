@@ -14,8 +14,8 @@ listing:
     image-height: 170px
     fields: [image, title, description, categories]
 ---
-::: {.homepage-banner}
-**Agriculture & Data Analysis**
+::: {.farm-banner}
+![](assets/farm-data-banner.jpg){fig-alt="A tractor cultivating fields, dairy cows grazing in a pasture, and subtle data visualisation graphics"}
 :::
 
 ::::: {.hero}

@@ -2,7 +2,7 @@ project:
   type: website
   output-dir: _site
   resources:
-    - assets/agriculture-data-banner.jpg
+    - assets/farm-data-banner.jpg
   render:
     - "*.qmd"
     - "projects/*.qmd"
@@ -57,7 +57,7 @@ website:
 format:
   html:
     theme: [cosmo, theme.scss]
-    css: [styles.css, branding.css]
+    css: [styles.css, branding.css, banner.css]
     toc: true
     code-copy: true
     code-fold: true

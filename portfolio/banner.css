@@ -1,0 +1,21 @@
+/* Text-free homepage masthead. The wide image retains its full composition. */
+.farm-banner {
+  margin: 1.3rem 0 1.45rem;
+  overflow: hidden;
+  border-radius: 1.1rem;
+  background-color: #143b30;
+  box-shadow: 0 5px 16px #173a2b14;
+}
+.farm-banner p, .farm-banner figure, .farm-banner .quarto-figure {
+  margin: 0;
+  padding: 0;
+}
+.farm-banner img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border: 0;
+}
+.farm-banner figcaption { display: none; }
+.farm-banner + .hero { margin-top: 0; }

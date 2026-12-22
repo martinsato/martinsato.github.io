@@ -1,30 +1,4 @@
-/* Homepage banner and professional contact links. */
-.homepage-banner {
-  display: flex;
-  align-items: center;
-  min-height: clamp(190px, 22vw, 270px);
-  margin: 1.3rem 0 1.45rem;
-  padding: clamp(1.35rem, 3.8vw, 3rem);
-  border-radius: 1.1rem;
-  overflow: hidden;
-  color: #fff;
-  background-color: #143b30;
-  background-image: linear-gradient(90deg, rgba(10, 31, 24, .45) 0%, rgba(10, 31, 24, .14) 53%, transparent 100%), url("assets/agriculture-data-banner.jpg");
-  background-position: center;
-  background-size: cover;
-  box-shadow: 0 5px 16px #173a2b14;
-}
-.homepage-banner p {
-  margin: 0;
-  max-width: 17ch;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(1.85rem, 3.9vw, 3.3rem);
-  font-weight: 600;
-  letter-spacing: -.025em;
-  line-height: 1.12;
-  text-shadow: 0 2px 9px #102f26aa;
-}
-.homepage-banner + .hero { margin-top: 0; }
+/* Professional contact links. */
 .contact-location { font-weight: 600; color: var(--muted, #52635b); }
 .contact-location::before, .publication-link::before { margin-right: .55rem; }
 .contact-links ul {
@@ -67,7 +41,5 @@
 .contact-links a.contact-link:hover { border-color: #91b9a2; background: #eef4ed; }
 .publication-link { color: #205a47; font-weight: 600; }
 @media (max-width: 760px) {
-  .homepage-banner { min-height: 175px; padding: 1.25rem; background-position: 54% center; }
-  .homepage-banner p { max-width: 12ch; }
   .contact-links ul { grid-template-columns: 1fr; }
 }
